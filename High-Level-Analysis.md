@@ -1,4 +1,5 @@
 # High-Level Context Diagram
+![Blank diagram](https://github.com/user-attachments/assets/6d23e352-1a28-461f-a57e-0f081f93aada)
 
 # User Personas
 
