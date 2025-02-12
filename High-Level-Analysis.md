@@ -75,7 +75,7 @@ Users will be able to participate in a discussion forum to share safety, concern
 The administrator will identify abuse of this forum and moderate it accordingly.
 * As an administrator, I want to be able to access all forums and their contents to determine safety is at the forefront. 
 * As an administrator, I want to be able to delete forums and modify the karma of the user responsible if ill use is determined. 
-* As an administrator, I want to endorse 
+* As an administrator, I want to identify contributors that are contributing well to the system. 
 
 ## User Authentication - User, Administrator
 Users tend to come from vulnerable populations, so as the functionality of our app expands, user authentication will be increasingly important for users to feel safe.
